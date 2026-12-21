@@ -1,0 +1,4 @@
+interface:
+  display_name: "粒子诗学 · Particle Poetry"
+  short_description: "创作《月引》风格的圆形点阵生成艺术、交互网页与无缝循环视频"
+  default_prompt: "用 $particle-poetry 创作风吹过沙丘的点阵动画，输出交互网页和竖屏循环视频。"
